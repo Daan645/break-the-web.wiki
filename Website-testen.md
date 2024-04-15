@@ -13,11 +13,14 @@ Door de pagina te tabben
 Ik kan dit testen doormiddel van een adblocker en een popperblocker te gebruiken
 
 ## Peformance test & internet snelheid
+
+### Desktop
+
 De website scoorde 78
 
 ![image](https://github.com/Daan645/break-the-web/assets/54812898/447bf3e2-cef4-4208-bdf2-5b05e2689386)
 
-### Wat kan er verbeterd worden?
+#### Wat kan er verbeterd worden?
 **Largest content paint**
 
 Ze hebben een hele grootte div met verschillende afbeeldingen geplaatst dit duurt erg lang om in te laden. Dit heeft veel invloed op de peformance [hier](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint?utm_source=lighthouse&utm_medium=devtools&hl=nl) kun je er meer over lezen.
@@ -41,9 +44,24 @@ Dit houdt in dat er niet wordt opgeslagen hoe wat er op een pagina stond in het 
 **Image size**
 Ze kunnen beter de images naar een andere file type veranderen die kleiner is er zijn veel png's deze zijn erg zwaar om in te laden.
 
+#### Mobile
+Op mobiel scoorde de site 56
 
+![image](https://github.com/Daan645/break-the-web/assets/54812898/e1adcc2b-d087-4c3d-b956-ead34d62e853)
 
+**Te grote DOM structuur**
 
+De DOM structuur is te groot dit zorgt ervoor dat de website langer moet laden. een te grote dom structuur houdt in dat er teveel geneste html elementen in elkaar zijn waardoor de website onnodig belast wordt. [Hier](https://developer.chrome.com/docs/lighthouse/performance/dom-size?utm_source=lighthouse&utm_medium=devtools&hl=nl) kun je er meer over vinden.
+
+**Minimaliseer het werk van de mainthread**
+Veel dingen worden ingeladen van via de mainthread. Als je te veel verkeer via de mainthread wordt de site erg traag. [Hier](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown?utm_source=lighthouse&utm_medium=devtools&hl=nl) kun je er meer over lezen.
+
+**Back / forward cache kan niet worden opgeslagen**
+
+Dit houdt in dat er niet wordt opgeslagen hoe wat er op een pagina stond in het geheugen van je computer. it zou er voor zorgen dat je sneller een pagina inlaadt als je er al een keer bent geweest. [Hier](https://developer.chrome.com/docs/lighthouse/performance/bf-cache?utm_source=lighthouse&utm_medium=devtools&hl=nl) kun je er meer over lezen.
+
+**Poor layout shifts**
+Dit betekend dat een div te groot is en overlapt dit zorgt voor onnodige vertraging.
 
 ## Muis / trackpad
 Werkt de website zonder muis / trackpad?
