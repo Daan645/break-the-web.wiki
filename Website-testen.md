@@ -44,7 +44,7 @@ Dit houdt in dat er niet wordt opgeslagen hoe wat er op een pagina stond in het 
 **Image size**
 Ze kunnen beter de images naar een andere file type veranderen die kleiner is er zijn veel png's deze zijn erg zwaar om in te laden.
 
-#### Mobile
+### Mobile
 Op mobiel scoorde de site 56
 
 ![image](https://github.com/Daan645/break-the-web/assets/54812898/e1adcc2b-d087-4c3d-b956-ead34d62e853)
