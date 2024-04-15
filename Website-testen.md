@@ -1,8 +1,16 @@
 # Website test
 Ik ga de website van mijn oude stage plek Epicwebsites testen. Ik ga testen op de volgende punten:
 - Peformance & internet snelheid test
+**Hoe kan ik dit testen?**
+Via lighthouse
+
 - Muis / trackpad
-- Ad blockers 
+**Hoe kan ik dit testen?**
+Door de pagina te tabben
+
+- Ad blockers / content blockers 
+**Hoe kan ik dit testen?**
+Ik kan dit testen doormiddel van een adblocker en een popperblocker te gebruiken
 
 ## Peformance test & internet snelheid
 De website scoorde 78
