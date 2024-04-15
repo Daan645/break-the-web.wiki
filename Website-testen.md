@@ -47,3 +47,7 @@ Ook werkt de pop-up voor hun chat niet met tab.
 
 ![image](https://github.com/Daan645/break-the-web/assets/54812898/b00b78eb-d20c-4a3a-809c-ac63efa06765)
 
+##Content / adblocker test
+Ik test met de adblocker u block origin.
+
+
