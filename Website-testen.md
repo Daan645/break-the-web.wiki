@@ -6,6 +6,7 @@ Ik ga de website van mijn oude stage plek Epicwebsites testen. Ik ga testen op d
 
 ## Peformance test & internet snelheid
 De website scoorde 78
+
 ![image](https://github.com/Daan645/break-the-web/assets/54812898/447bf3e2-cef4-4208-bdf2-5b05e2689386)
 
 ### Wat kan er verbeterd worden?
