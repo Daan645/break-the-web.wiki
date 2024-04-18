@@ -14,6 +14,13 @@ Ik kan dit testen doormiddel van een adblocker en een popperblocker te gebruiken
 
 ## Peformance test & internet snelheid
 
+## internet snelheid
+Ik heb dit getest via de developertool, ik heb bij netwerk cache uitgeschakeld en de snelheid naar langzame 3g gezet. 
+Ik merkte op dat de website overal al duidelijk ruimte had gereserveerd voor afbeeldingen etc, waardoor de layout niet veel veranderde dit was erg fijn voor het gebruik. Het enige wat wel vervelend kan zijn ids dat formulieren langzaam inladen en daardoor ook helemaal niet te zien zijn misschien is het hier mogelijk om een duidelijke titel te maken bij het kopje waar de formulier is want deze laden wat sneller, dit ontbrak.
+
+## peformance
+Ik heb de peformance getest via de developer tool in arc, met lighthouse. Dit ging via de prestatie test. Ik heb dit voor zowel mobile als desktop getest hieronder lees je daar meer over.
+
 ### Desktop
 
 De website scoorde 78
